@@ -1,0 +1,124 @@
+#parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-size: cover;
+    background-image: url(img/bg-slides-3.png);
+}
+body{
+    font-family: calibri;
+}
+#imglogo{
+    position: absolute;
+    height: 5%;
+    top: 2%;
+    left: 7%;
+}
+#overlay{
+    position: absolute;
+    top: 1%;
+    right: 8%;
+    height: 7%;
+    width: 40%;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 30px;
+}
+#divlink{
+    position: absolute;
+    justify-self: center;
+    margin: 2.5%;
+    display: flex;
+    gap: 30px;
+}
+a{
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 0.8em;
+    font-weight: 600;
+}
+#overlay1{
+    position: absolute;
+    height: 10%;
+    width: 15%;
+    bottom: 3%;
+    left: 7%;
+    border-radius: 10px;
+    background-color: rgba(128, 128, 128, 0.67);
+}
+#overlay2{
+    position: absolute;
+    height: 10%;
+    width: 15%;
+    bottom: 3%;
+    left: 24%;
+    border-radius: 10px;
+    background-color: rgba(128, 128, 128, 0.67);
+}
+#overlay3{
+    position: absolute;
+    height: 10%;
+    width: 15%;
+    bottom: 3%;
+    left: 41%;
+    border-radius: 10px;
+    background-color: rgba(128, 128, 128, 0.67);
+}
+#overlay4{
+    position: absolute;
+    height: 10%;
+    width: 15%;
+    bottom: 3%;
+    left: 58%;
+    border-radius: 10px;
+    background-color: rgba(128, 128, 128, 0.67);
+}
+#overlay5{
+    position: absolute;
+    height: 10%;
+    width: 15%;
+    bottom: 3%;
+    left: 75%;
+    border-radius: 10px;
+    background-color: rgba(128, 128, 128, 0.67);
+}
+#img{
+    position: absolute;
+    height: 45%;
+    margin: 9%;
+    border-radius: 30px;
+}
+p{
+    position: absolute;
+    color: whitesmoke;
+    left: 30%;
+    top: 2%;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+#product{
+    position: absolute;
+    font-weight: bold;
+    margin: 16%;
+    color: white;
+    font-size: 3.5em;
+}
+#bank{
+    position: absolute;
+    top: 45%;
+    left: 35%;
+    color: white;
+}
+#explore{
+    position: absolute;
+    font-size: 0.9em;
+    top: 50%;
+    left: 43%;
+    width: 7%;
+    padding: 10px;
+    text-align: center;
+    border-radius: 7px;
+    border: 1px solid white;
+    background-color: rgba(255, 255, 255,);
+}
